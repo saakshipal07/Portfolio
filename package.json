@@ -14,7 +14,10 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-scroll": "^1.9.3",
-    "tailwindcss": "^4.3.5"
+    "react-typing-effect": "^2.0.5",
+    "tailwindcss": "^4.3.5",
+    "typewriter-effect": "^3.3.0",
+    "typing-effect": "^1.1.2"
   },
   "devDependencies": {
     "@types/react": "^19.2.18",

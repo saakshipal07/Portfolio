@@ -1,9 +1,38 @@
 import React from 'react'
+import profileimg from "../../assets/profileimg.jpg"
+import Typewriter from 'typewriter-effect';
+import "./Home.css"
 
 const Home = () => {
   return (
-    <div id='home' className='w-100% h-100% min-h-screen bg-amber-400'>
-      <h2>Home pages</h2>
+    <div id='home' >
+      <div className="lefthome">
+        <div className="details">
+          <div className="detail-text1">i'm</div>
+          <div className="detail-text2 ">Sakshi Pal  </div>
+          <div className="detail-text3">
+            <Typewriter
+              options={{
+                strings: ["Web developer", "React developer", "Frontend developer"],
+                speed: 50,
+                deleteSpeed: 100,
+                delay:100,
+              loop: true,
+              autoStart: true,
+              }}    />
+
+          </div>
+          <button className='hire-btn'>Hire me</button>
+        </div>
+      </div>
+
+      <div className="righthome ">
+          
+
+              <img src={profileimg} alt="Profile"/>
+         
+        
+      </div>
       
     </div>
   )

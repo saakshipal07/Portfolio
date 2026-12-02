@@ -10,7 +10,7 @@ const Nav = () => {
 
   return (
     
-   <nav className='px-15 py-2 bg-gray-500  m-1 flex items-center justify-between  fixed top-0 right-0 left-0'>
+   <nav className='px-15 py-2 bg-gray-500  m-2 flex items-center justify-between top-0 right-0 left-0 '>
     <h1 className='text-4xl font-bold bg-linear-to-r from-blue-500 to-white bg-clip-text text-transparent '>Portfolio</h1>
     <ul className='flex text-2xl justify-evenly items-center gap-5  desktopmenu'>
       <Link to="home" activeClass='active' smooth={true} duration={500} spy={true}><li className='hover:text-green-100   '>Home</li></Link>

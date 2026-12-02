@@ -1,0 +1,117 @@
+#home{
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:space-between;
+  /* gap:5px; */
+  color: antiquewhite;
+} 
+.lefthome{
+  width:50%;
+  height:100vh;
+  display:flex;
+  justify-content:center; 
+  align-items:center;
+
+}
+.righthome{
+  width:50%;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+.righthome img{
+
+  min-width: 300px;
+  min-height: 300px;
+  width:50%;
+  height:50%;
+  border-radius:50%;
+  object-fit:cover;
+}
+ .hire-btn{
+  background-color: rgb(50, 109, 226);
+  color: antiquewhite;
+  padding: 15px;
+  border-radius: 5px;
+  border:none;
+  cursor:pointer;
+  margin-top: 1.5rem;
+}
+.hire-btn:hover{
+  background-color: rgb(36, 35, 35);
+  color: antiquewhite;
+  padding: 10px;
+
+  border-radius: 5px;
+  border:2px solid rgb(23, 213, 247);
+  cursor:pointer;
+  transform:scale(1.1);
+}
+
+/* .hire-btn:hover{
+  background-color: rgb(36, 35, 35);
+  color: antiquewhite;
+  padding: 10px;
+
+  border-radius: 5px;
+  border:2px solid rgb(23, 213, 247);
+  cursor:pointer;
+  transform:scale(1.1);
+} */
+ .detail-text1{
+  font-size: 1rem;
+  /* font-weight: 500; */
+  color: rgb(153, 141, 141);
+ }
+ .detail-text2{
+  font-size: 3rem;
+  font-weight: 200;
+  color: linear-gradient(to right, rgb(21, 98, 170), rgb(153, 198, 235));
+ }
+ .detail-text3{
+  display:block;
+  font-size: 2rem;
+  font-weight: 200;
+  padding: 1px 10px;
+  color: rgb(133, 125, 125);
+  width: 350px;
+ }
+
+
+@media(max-width:750px) {
+
+  #home{
+    flex-direction:column-reverse;
+    /* padding: 5px; */
+   
+  }
+  .lefthome{
+    width:100%;
+    height:50vh;
+    /* display:flex;
+    justify-content:center; 
+    align-items:center;
+   */
+  }
+  .righthome{
+    width:100%;
+    height:50vh;
+    /* display:flex;
+    justify-content:center;
+    align-items:center; */
+    /* position:relative; */
+    align-items:end;
+  }
+  .righthome img{
+    min-width: 200px;
+    min-height: 200px;
+    width:30%;
+    height:30%;
+    border-radius:50%;
+    object-fit:cover;
+  }
+  
+}
