@@ -1,0 +1,70 @@
+.card-div{
+  width: 400px;
+  height: 200px;
+  background-color: rgb(48, 46, 46);
+   overflow: hidden;
+   position: relative;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   border: 2px solid rgb(22, 21, 21) ;
+   border-radius: 5%;
+   box-shadow: 2px 2px 1px 0px rgb(56, 56, 56);
+}
+
+.card-div h1{
+  font-size: 2rem;
+}
+.glow{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background: linear-gradient(to bottom, rgba(168, 234, 245, 0.397), rgba(253, 255, 255, 0.664));
+  /* background: linear-gradient(to top, rgba(130, 224, 241, 0.644), rgba(182, 118, 0, 0.664)); */
+  display: none;
+
+}
+.cardhover{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  bottom:0;
+  transform: translateY(-100%);
+  overflow: hidden;
+  transition: all 0.5s ease-in-out;
+  /* background: linear-gradient(to top, rgba(68, 227, 255, 0.705), rgba(138, 233, 228, 0.664)); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* border: 3px solid transparent; */
+}
+.card-div:hover .cardhover{
+   
+  /* position: absolute; */ 
+  transform: translateY(0%);
+}
+.card-div:hover .glow{
+  display:flex;
+
+}
+
+.cardhover img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+
+}
+@media (max-width:750px){
+
+  .card-div{
+  width: 70%;
+  height: 200px;
+  background-color: rgb(48, 46, 46);
+   overflow: hidden;
+   position: relative;
+   /* padding:10px; */
+   
+}
+}
