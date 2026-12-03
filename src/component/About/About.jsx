@@ -6,7 +6,7 @@ import cardimg2 from "../../assets/cardimg1.jpg"
 
 const About = () => {
   return (
-    <div id='about' className='w-100% h-100%  '>
+    <div id='about' >
       <div className='leftabout'>
         <div className='leftAbout-timeline'>
           <div className='circle'></div>
