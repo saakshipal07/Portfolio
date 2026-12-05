@@ -24,7 +24,6 @@
   background: linear-gradient(to right, rgba(168, 234, 245, 0.397), rgba(253, 255, 255, 0.664));
   /* background: linear-gradient(to top, rgba(130, 224, 241, 0.644), rgba(182, 118, 0, 0.664)); */
   display: none;
-
 }
 .cardhover{
   width: 100%;
@@ -38,12 +37,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-
-  /* border: 3px solid transparent; */
 }
 .card-div:hover .cardhover{
 
-  /* transform: translateY(0%); */
+  transform: translateY(0%);
 }
 .card-div:hover .glow{
   display:flex;
