@@ -3,8 +3,40 @@ import './about.css'
 import Card from '../Card/Card'
 import cardimg1 from "../../assets/mern img.png"
 import cardimg2 from "../../assets/cardimg1.jpg"
+import { useGSAP } from '@gsap/react'
+import gsap from 'gsap'
+import {ScrollTrigger} from 'gsap/all'
+gsap.registerPlugin(ScrollTrigger)
 
-const About = () => {
+
+// import _ScrollTrigger from 'gsap/all'
+// import { gsap } from 'gsap/gsap-core'
+
+function About() {
+
+useGSAP(()=>{
+  gsap.from('.circle',{
+    x:-100,
+    duration:0.5,
+    opacity:0,
+     scrollTrigger:{
+      trigger:".circle",
+      scroll:"body",
+      scrub:2
+     }
+  })
+  gsap.from('.line',{
+    x:-100,
+    duration:0.5,
+    opacity:0,
+     scrollTrigger:{
+      trigger:".line",
+      scroll:"body",
+      scrub:2
+     }
+
+  })
+})
   return (
     <div id='about' >
       <div className='leftabout'>

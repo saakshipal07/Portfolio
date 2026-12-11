@@ -73,11 +73,10 @@
  }
  .detail-text3{
   display:block;
-  font-size: 3rem;
-  font-weight: 200;
+  font-size: 2rem;
   padding: 1px 10px;
-  color: rgb(133, 125, 125);
-  width: 350px;
+  color: rgb(201, 198, 198);
+  width: 400px;
  }
 
 

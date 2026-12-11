@@ -1,9 +1,41 @@
-import React from 'react'
+import React, { use } from 'react'
 import profileimg from "../../assets/profileimg.jpg"
 import Typewriter from 'typewriter-effect';
 import "./Home.css"
+import { useGSAP } from '@gsap/react';
+import gsap from 'gsap'
+
+
 
 const Home = () => {
+
+  
+    useGSAP(()=>{
+
+      gsap.from('.lefthome',{
+      x:-100,
+      duration:2,
+      opacity:0
+    })
+    gsap.from(".detail-text1",{
+      y:80,
+      duration:2,
+      opacity:0
+    })
+    gsap.from(".detail-text2",{
+      y:80,
+      duration:2,
+      opacity:0
+    })
+    gsap.from('.righthome',{
+     x:80,
+     duration:2,
+     opacity:0
+
+    })
+    
+})
+
   return (
     <div id='home' >
       <div className="lefthome">
@@ -15,7 +47,7 @@ const Home = () => {
               options={{
                 strings: ["Web developer", "React developer", "Frontend developer"],
                 speed: 50,
-                deleteSpeed: 100,
+                deleteSpeed:150,
                 delay:100,
               loop: true,
               autoStart: true,

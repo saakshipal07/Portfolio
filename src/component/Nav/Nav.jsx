@@ -2,11 +2,28 @@ import React from 'react'
 import{Link} from "react-scroll"
 import  "./nav.css"
 import { useRef } from 'react'
+import {useGSAP} from '@gsap/react'
+import gsap from 'gsap'
 
 const Nav = () => {
 
   const menuRef = useRef(null);
   const hamRef = useRef(null);
+  useGSAP(()=>{
+    let tl=gsap.timeline()
+    tl.from("nav h1",{
+      y:-100,
+      duration:0.5,
+      opacity:0
+    })
+    tl.from("nav ul li",{
+      x:100,
+      duration:0.5,
+      opacity:0,
+      // stagger:1
+    })
+
+  })
 
   return (
     

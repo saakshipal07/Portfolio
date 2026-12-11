@@ -44,6 +44,8 @@
   width:2px;
   height:150px;
   background-color:white;
+  margin-left: 1rem;
+ 
 }
 .leftAbout-details{
     display:flex;
@@ -62,10 +64,13 @@
   color:white;
 }
 .leftAbout-timeline{
+  /* background-color: #e4b126; */
   display:flex;
   flex-direction:column;
   justify-content:center;
   align-items:center;
+  text-align: center;
+  padding: 4;
 }
 .leftAbout-details h2{
   font-size:50px;
