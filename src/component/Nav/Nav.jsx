@@ -44,7 +44,7 @@ const Nav = () => {
 
     {/* hamburger menu */}
 
-    <div className='hamburger-menu flex flex-col justify-center items-center gap-1.5  ' ref={hamRef} onClick={()=>{
+    <div className='hamburger-menu flex flex-col justify-center items-center gap-1.5 w-100vw ' ref={hamRef} onClick={()=>{
      menuRef.current.classList.toggle('activemobilemenu');
      hamRef.current.classList.toggle('activeham');
 
