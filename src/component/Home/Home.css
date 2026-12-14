@@ -188,6 +188,9 @@ li{
  
   
 } */ 
+:root {
+  --nav-height: 70px;
+}
 
 #home {
   width: 100%;
@@ -200,6 +203,12 @@ li{
   position: relative;
   gap: 30px;
   box-sizing: border-box;
+    /* min-height: 100vh; */
+    scroll-margin-top: var(--nav-height);
+  height: auto;
+  padding-top: calc(var(--nav-height) + 20px);
+  
+
 }
 
 .lefthome {
@@ -276,72 +285,100 @@ li {
   list-style: none;
 }
 
+
 /* Tablet */
+
 @media (max-width: 900px) {
+
+
   #home {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
     flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
     gap: 25px;
-    text-align: center;
-    padding: 30px 20px;
+    padding: 100px 20px 30px;
+    box-sizing: border-box;
   }
 
-  .lefthome,
+    .lefthome,
+.righthome {
+  height: auto;
+  min-height: 0;
+}
+  .lefthome {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible;
+  }
+
   .righthome {
     width: 100%;
+    height: auto;
+    display: flex;
     justify-content: center;
     align-items: center;
   }
 
   .righthome img {
-    width: clamp(200px, 35vw, 300px);
+    width: clamp(180px, 35vw, 280px);
+    min-width: 0;
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
   }
 
   .detail-text3 {
-    margin: auto;
-  }
-
-  .media {
-    justify-content: center;
+    width: 100%;
+    max-width: 400px;
   }
 }
 
-/* Mobile */
 @media (max-width: 450px) {
   #home {
     min-height: 100svh;
-    gap: 15px;
-    padding: 20px 15px;
+    height: auto;
+    padding: 90px 15px 30px;
+    gap: 20px;
   }
 
   .lefthome {
     width: 100%;
-    padding: 0 5px;
+    height: auto;
+    overflow: visible;
   }
 
   .righthome {
     width: 100%;
+    height: auto;
   }
 
   .righthome img {
-    width: 200px;
+    width: 190px;
+    min-width: 0;
+    min-height: 0;
+    height: auto;
   }
 
   .detail-text1 {
-    font-size: 1rem;
+    font-size: 1.2rem;
   }
 
   .detail-text2 {
-    font-size: clamp(1.8rem, 8vw, 2.5rem);
+    font-size: clamp(1.7rem, 8vw, 2.2rem);
   }
 
   .detail-text3 {
     width: 100%;
     max-width: 320px;
     font-size: 1rem;
-    line-height: 1.5;
-  }
-
-  .hire-btn {
-    padding: 12px 22px;
+    overflow-wrap: break-word;
   }
 }
+
