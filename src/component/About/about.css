@@ -2,137 +2,160 @@
   display:flex;
   width: 100%;
   height: 100%;
-  /* justify-content: center; */
- background-color:rgb(39, 38, 38);
- /* overflow: hidden; */
- padding: 5px;
- margin-top: 2px;
- margin-bottom: 5px;
- 
-  /* color:white; */
+  justify-content: center;
 }
-.rightabout{
-  width: 50%;
-  height: 100%;
+ 
+ .about-card{
+  overflow-x: scroll;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 30px;
-  /* background-color: #e4b126; */
-}
-.leftabout{
-  width:50%;
- height:100%;
-
-  display:flex;
-  /* flex-direction:column; */
-  justify-content:center;
-  align-items:center;
-  gap:20px;
-
-}
-.circle{
-  width:50px;
-  height:50px;
-  border-radius:50%;
-  /* background-color:red; */
- background:linear-gradient(to right, #6deece, #dee7de);
- 
-}
-.line{
-  width:2px;
-  height:150px;
-  background-color:white;
-  margin-left: 1rem;
- 
-}
-.leftAbout-details{
-    display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  padding:10px;
-  gap: 20px;
-}
-.leftAbout-details h1{
-  font-size:40px;
-  color:white;
-}
-.leftAbout-details ul{
-  font-size:20px;
-  color:white;
-}
-.leftAbout-timeline{
-  /* background-color: #e4b126; */
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
   text-align: center;
-  padding: 4;
-}
-.leftAbout-details h2{
-  font-size:50px;
-  background:linear-gradient(to right, #e4b126, #a8dfa8);
-  background-clip:text;
-  color:transparent;
-
-}
-.context{
-  width: 400px;
-
-}
-.leftAbout-personalDetails{
-  background-color:rgb(24, 24, 24);
-  color:white;
- 
-}
-@media(max-width:900px) {
-  #about{
-    display: flex;
-    flex-direction:column;
-  }
-  .rightabout{
-  width: 100%;
-  height: 50%;
-  padding: 5px;
- 
-  /* display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 20px; */
-  /* background-color: #e4b126; */
-}
-.leftabout{
-  width:100%;
- height:50%;
-}
-.context{
-  width: 300px;
-}
-.line{
-  width:2px;
-  height:250px;
-  background-color:white;
-}
-
-}
-@media(max-width:400px){
-  .leftAbout-timeline{
-    display: none;
-  }
-  .context{
-    width: 100px;
-   overflow-wrap: break-word;
-   line-height: normal;
-  }
-  .context h2{
-  font-size: 25px;
-  }
-  .context ul{
-  font-size: 17px;
-  }
   
+  
+ }
+ .about-card::-webkit-scrollbar{
+  display: none;
+ }
+ .context{
+overflow-x: scroll;
+ }
+ .context::-webkit-scrollbar{
+  display:none;
+ }
+ .dots {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  /* background-color: aqua; */
+  margin-top: 20px;
+  z-index: 2;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgb(92, 91, 91);
+  cursor: pointer;
+}
+
+.dot.active {
+  background: purple;
+  width: 20px;
+  border-radius: 10px;
+}
+
+
+/* 1st div beat fade */
+.beat-Fade {
+  position: relative;
+  isolation: isolate;
+}
+
+.beat-Fade::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: #563299; */
+  border: 2px solid rgb(239, 241, 239);
+    border-radius: 50px;
+  z-index: -1;
+
+  animation: beatFade 5s ease-in-out infinite;
+}
+
+
+
+ @keyframes beatFade {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+
+  25% {
+    transform: scale(0.2);
+    opacity: 0.2;
+  }
+
+   50% {
+    transform: scale(0.3);
+    opacity: 0.4;
+  } 
+
+  75% {
+    transform: scale(0.5);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: scale(0.75);
+    opacity: 0.5;
+  }
+}
+
+.beat-Fade2 {
+  position: relative;
+  isolation: isolate;
+  
+}
+
+.beat-Fade2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* background: #563299; */
+  border: 2px solid rgb(197, 195, 195);
+    border-radius: 50px;
+  z-index: -1;
+
+  animation: beatFade2 3s ease-in-out infinite;
+}
+
+
+
+ @keyframes beatFade2 {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+
+  25% {
+    transform: scale(0.2);
+    opacity: 0.2;
+  }
+
+   50% {
+    transform: scale(0.3);
+    opacity: 0.4;
+  } 
+
+  75% {
+    transform: scale(0.5);
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: scale(0.75);
+    opacity: 0.5;
+  }
+}
+
+@media (max-width:900px) {
+  .context{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  } 
+  .beat-Fade{
+    margin-left: 70px;
+  }
+}
+@media (max-width:450px) {
+  .beat-Fade{
+    margin-left: 20px;
+  }
 }

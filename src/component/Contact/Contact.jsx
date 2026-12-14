@@ -1,12 +1,45 @@
 import React from 'react'
 import './contact.css'
-import contimg from '../../assets/contact2.png'
-
+// import contimg from '../../assets/contact2.png'
+import { useGSAP } from '@gsap/react'
+import gsap from 'gsap'
 
 
 
 
 const Contact = () => {
+  useGSAP(()=>{
+    gsap.from('.head',{
+      y:100,
+      opacity:0.5,
+      duration:0.2,
+      scrollTrigger:{
+        trigger:".head",
+        scroll:'body',
+        scrub:1,
+        // markers:true,
+        start:"top 80%",
+        end:"top 70%"
+      },
+    })
+
+    // gsap.from('form',{
+    //   y:100,
+    //   opacity:0.5,
+    //   duration:0.1,
+    //   // scrollTrigger:{
+    //   //   trigger:"form",
+    //   //   scroll:'body',
+    //   //   scrub:2,
+    //   //   // markers:true,
+    //   //   start:"top 80%",
+    //   //   end:"top 70%"
+    //   // },
+    // })
+})
+  
+
+   
   return (
     <>
     <div id='contact' className='w-100% '> 
@@ -27,9 +60,6 @@ const Contact = () => {
       </div>
         </div> 
           
-      
-      
-      
          </div>
         
          
@@ -37,5 +67,7 @@ const Contact = () => {
     </>
   )
 }
+
+
 
 export default Contact

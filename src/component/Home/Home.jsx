@@ -4,7 +4,14 @@ import Typewriter from 'typewriter-effect';
 import "./Home.css"
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap'
+// import FontAwesomeIcon from "@fortawesome/react-fontawesome"
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faGithub, faLinkedin ,faInstagram} from '@fortawesome/free-brands-svg-icons';
 
+
+
+
+// import 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css'
 
 
 const Home = () => {
@@ -38,9 +45,9 @@ const Home = () => {
 
   return (
     <div id='home' >
-      <div className="lefthome">
+      <div className="lefthome ">
         <div className="details">
-          <div className="detail-text1">i'm</div>
+          <div className="detail-text1">Hello! <span>I'm</span></div>
           <div className="detail-text2 ">Sakshi Pal  </div>
           <div className="detail-text3">
             <Typewriter
@@ -54,7 +61,21 @@ const Home = () => {
               }}    />
 
           </div>
-          <button className='hire-btn'>Hire me</button>
+          <button className='hire-btn'>
+            <a href="/CV.pdf" download="CV.pdf">Download CV</a>
+            </button>
+             <div className='mt-5 flex gap-2 media text-center   '>
+              <a href="https://github.com/saakshipal07">
+                    <FontAwesomeIcon icon={faGithub} className='text-2xl'/>
+              </a>
+              <a href="https://www.linkedin.com/in/sakshi-pal-705312251">
+                 <FontAwesomeIcon icon={faLinkedin} className='text-2xl'/>
+              </a>
+              <a href="https://www.instagram.com/sakshipal_28?fqnt=NzB4Y2c2OG9oeTRl">
+                <FontAwesomeIcon icon={faInstagram} className='text-2xl' />
+              </a>
+               
+            </div>
         </div>
       </div>
 
@@ -62,7 +83,8 @@ const Home = () => {
           
 
               <img src={profileimg} alt="Profile"/>
-         
+
+              
         
       </div>
       
