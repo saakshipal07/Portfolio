@@ -2,8 +2,8 @@
  position: relative;
   border: 1px solid #333;
   border-radius: 15px;
-  background: #333232;
   isolation: isolate;
+  background-color: #202229;
 
 }
 .aboutcard-div::before {

@@ -59,7 +59,7 @@ form{
   flex-direction: column;
  padding: 30px;
  
-  background-color: rgb(68, 69, 71);
+  background-color: rgb(39, 42, 46);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -78,7 +78,7 @@ form input  {
   width: 85%;
   min-height: 50px;
   box-sizing: border-box;
-  border: 1px solid rgb(43, 42, 42);
+  border: 1px solid rgb(119, 119, 119);
   border-radius: 15px;
   padding: 15px;
   outline: none;
@@ -88,7 +88,7 @@ form input  {
    width: 85%;
    min-height: 120px;
    box-sizing: border-box;
-  border: 1px solid rgb(43, 42, 42);
+  border: 1px solid rgb(119, 119, 119);
   border-radius: 15px;
   padding: 15px;
    outline: none;

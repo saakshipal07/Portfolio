@@ -12,7 +12,7 @@ function Aboutcard(props) {
  
   return (
     <div>
-      <div className=' w-100 h-120 bg-gray-700 rounded-2xl flex flex-col gap-7 item-center p-5 aboutcard-div '>
+      <div className=' w-100 h-120  rounded-2xl flex flex-col gap-7 item-center p-5 aboutcard-div '>
         <h2 className='text-3xl text-white'>{props.heading}</h2>
         <div className='flex item-center w-100%  flex-col w-100% '>
 
