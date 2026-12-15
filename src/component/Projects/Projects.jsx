@@ -71,7 +71,8 @@ const carddata=[
     title:" Personal Portfolio",
     projectImg:imgs2,
     projectDescription:" A modern personal portfolio that represents my journey as a frontend developer, highlighting my technical skills, creative ideas, and development projects through an engaging and interactive user experience"
-}
+},
+
 ]
   return (
     <div id='project' >
@@ -82,9 +83,9 @@ const carddata=[
           carddata.map((ele,idx)=>(
            
             <a href={ele.link}  >
-        <li className='hover:text-green-100 '>
+        <div className='hover:text-green-100 '>
            <Card props={carddata[idx]} key={idx}  />
-          </li>
+          </div>
           </a>
 
           ))

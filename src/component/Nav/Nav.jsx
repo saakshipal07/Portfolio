@@ -27,9 +27,9 @@ const Nav = () => {
 
   return (
     
-   <nav className='px-15 py-2 bg-gray-500  m-2 flex items-center justify-between top-0 right-0 left-0 '>
-    <h1 className='text-4xl font-bold bg-linear-to-r from-blue-500 to-white bg-clip-text text-transparent '>Portfolio</h1>
-    <ul className='flex text-2xl justify-evenly items-center gap-5  desktopmenu'>
+   <nav className='px-6 md:bg-gray-500  '>
+    <h1 className='text-5xl font-bold bg-linear-to-r from-blue-500 to-white bg-clip-text text-transparent '>Portfolio</h1>
+    <ul className='flex text-4xl justify-evenly items-center gap-8 desktopmenu'>
       <Link to="home" activeClass='active' smooth={true} duration={500} spy={true}><li className='hover:text-green-100   '>Home</li></Link>
       <Link to="about" activeClass='active' smooth={true} duration={500} spy={true}><li className='hover:text-green-100 '>About</li></Link>
       <Link to="project"  activeClass='active' smooth={true} duration={500} spy={true}><li className='hover:text-green-100 '>Project</li></Link>
@@ -44,7 +44,7 @@ const Nav = () => {
 
     {/* hamburger menu */}
 
-    <div className='hamburger-menu flex flex-col justify-center items-center gap-1.5 w-100vw ' ref={hamRef} onClick={()=>{
+    <div className='hamburger-menu flex flex-col justify-center items-center gap-1.5 ' ref={hamRef} onClick={()=>{
      menuRef.current.classList.toggle('activemobilemenu');
      hamRef.current.classList.toggle('activeham');
 

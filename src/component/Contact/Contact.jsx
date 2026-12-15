@@ -8,42 +8,47 @@ import gsap from 'gsap'
 
 
 const Contact = () => {
+
   useGSAP(()=>{
     gsap.from('.head',{
       y:100,
-      opacity:0.5,
-      duration:0.2,
+      opacity:0.75,
+      duration:0.02,
       scrollTrigger:{
         trigger:".head",
         scroll:'body',
         scrub:1,
-        // markers:true,
+      //  markers:true,
         start:"top 80%",
         end:"top 70%"
       },
     })
 
-    // gsap.from('form',{
-    //   y:100,
-    //   opacity:0.5,
-    //   duration:0.1,
-    //   // scrollTrigger:{
-    //   //   trigger:"form",
-    //   //   scroll:'body',
-    //   //   scrub:2,
-    //   //   // markers:true,
-    //   //   start:"top 80%",
-    //   //   end:"top 70%"
-    //   // },
-    // })
+    gsap.from('.contact-form',{
+      y:100,
+      opacity:0.1,
+      duration:0.4,
+      scrollTrigger:{
+        trigger:".contact-form",
+        scroll:'body',
+        scrub:1,
+      //  markers:true,
+        start:"top 70%",
+        end:"top 40%"
+      },
+    })
+
+
+
+    
 })
   
 
    
   return (
     <>
-    <div id='contact' className='w-100% '> 
-       <div className='bg'>
+    <div id='contact'> 
+       <div className='container'>
         <div className='head'>
           <h1>Contact</h1>
         </div>
@@ -52,9 +57,9 @@ const Contact = () => {
         
         <form action="https://formspree.io/f/xppralrp" method='Post'>
          
-          <input type="text" name='Username' placeholder='Enter your name' />
-           <input type="email" name="Email" id="email"  placeholder='Email'/>
-          < textarea name="message" id="message" placeholder='Message' />
+          <input type="text" name='Username' placeholder='Enter your name'  className='text-2xl'/>
+           <input type="email" name="Email" id="email"  placeholder='Email' className='text-2xl'/>
+          < textarea name="message" id="message" placeholder='Message' className='text-2xl' />
           <input type="submit" value="submit" id='submit' />
         </form>
       </div>

@@ -7,7 +7,7 @@ import {ScrollTrigger} from 'gsap/all'
 
 gsap.registerPlugin(ScrollTrigger)
 gsap.registerPlugin(SplitText)
-import Aboutcard from '../Aboutcard'
+import Aboutcard from '../AboutCard/Aboutcard'
 
 function About() {
   const [activeIndex,setActiveIndex]=useState();
@@ -19,23 +19,25 @@ function About() {
 
     gsap.from('.Aboutmain',{
       y:100,
-      opacity:0,
+      opacity:0.4,
       duration:1,
       scrollTrigger:{
         trigger:".Aboutmain",
         scroll:'body',
         scrub:1,
-
+        // markers:true,
+       start:"top 20% ",
+        end:"top 75%"
        
       },
 
 
   })
    gsap.from(split.lines, {
-  duration: 0.02, 
+  duration: 0.2, 
   y: 100,         // animate from 100px below
   autoAlpha:0,   // fade in from opacity: 0 and visibility: hidden
-  stagger: 0.05,  // 0.05 seconds between each
+  stagger: 0.2,  // 0.05 seconds between each
   scrollTrigger:{
         trigger:".split",
         scroll:'body',
@@ -60,6 +62,8 @@ function About() {
         end:"top 80%"
       },
 })
+
+
   })
 
 
@@ -89,11 +93,11 @@ const d=[
 
   
   return (
-    <div id='about' className='flex flex-col justify-center item-center  text-center ' >
-      <div className=' px-8 About-top flex flex-col justify-center item-center text-center Aboutmain  '>
-        <h2 className='text-3xl  text-white '>About Me</h2>
-        <div className='flex justify-center item-center text-center  '>
-           <h2 className='text-center w-200 text-2xl text-white split'>
+    <div id='about'   >
+      <div className=' px-8  flex flex-col justify-center item-center text-center Aboutmain  '>
+        <h2 className='text-5xl text-white py-8'>About Me</h2>
+        <div className='flex justify-center item-center text-center '>
+           <h2 className='text-center text-[26px] text-white split leading-10 max-w-6xl  p-5 '>
             I'm an Information Technology graduate with a keen interest in frontend development. I enjoy building responsive web interfaces and interactive applications using HTML, CSS, JavaScript, React.js, and Tailwind CSS. I believe in learning through hands-on projects, experimenting with new ideas, and continuously improving my development skills.
              </h2>
 
@@ -102,7 +106,7 @@ const d=[
         <div className= 'w-24 h-24 p-2 rounded-full text-center mx-40 mt-10 beat-Fade'>
           <div className= 'w-19 h-19 px-0.5 py-0.2 rounded-full text-center beat-Fade2 ' > 
 
-            <button className= 'w-17 h-17   rounded-full text-center text-gray-100 resume-btn' >
+            <button className= 'w-17 h-17 text-xl rounded-full text-center text-gray-100 resume-btn' >
                <a href="/CV.pdf" download="CV.pdf">Resume</a></button>
            
             </div>
@@ -114,7 +118,7 @@ const d=[
       </div>
     
       <div className='about-card' >
-          <div className= 'w-250 flex justify-center gap-5  context'>
+          <div className= ' flex justify-center gap-5  context'>
             <Aboutcard heading='Development' para={d[0]}/>
             <Aboutcard heading="Illustration" para={d[1]}/>
             <Aboutcard heading="My Toolkit" para={d[2]}/>

@@ -1,0 +1,24 @@
+.aboutcard-div {
+ position: relative;
+  border: 1px solid #333;
+  border-radius: 15px;
+  background: #333232;
+  isolation: isolate;
+
+}
+.aboutcard-div::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  border: 1px solid #55d1f7;
+  box-shadow: 0 0 10px #55a1f7,
+              0 0 20px rgba(85, 174, 247, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.aboutcard-div:hover::before {
+  opacity: 1;
+}

@@ -195,13 +195,14 @@ li{
 #home {
   width: 100%;
   min-height: 100vh;
+  height: auto;
   display: flex;
   justify-content: center;
   align-items: center;
   color: antiquewhite;
-  padding: 40px 6%;
-  position: relative;
-  gap: 30px;
+  padding: 90px 20px 30px;
+  /* position: relative; */
+  /* gap: 30px; */
   box-sizing: border-box;
     /* min-height: 100vh; */
     scroll-margin-top: var(--nav-height);
@@ -217,6 +218,7 @@ li{
   justify-content: center;
   align-items: center;
   min-width: 0;
+
 }
 
 .righthome {
@@ -226,6 +228,7 @@ li{
   align-items: center;
   position: relative;
   min-width: 0;
+
 }
 
 .righthome img {
@@ -235,15 +238,24 @@ li{
   border-radius: 50%;
   object-fit: cover;
 }
+.details{
+  display: flex;
+  flex-direction: column;
+  /* background-color: #805454; */
+  width: 600px;
+  gap: 10px;
+  padding: 5px;
+}
 
 .detail-text1 {
-  font-size: clamp(1rem, 2.5vw, 2rem);
+  /* font-size: clamp(1rem, 2.5vw, 2rem); */
+  /* font-size: 3rem; */
   font-weight: 100;
   color: rgb(153, 141, 141);
 }
 
 .detail-text2 {
-  font-size: clamp(2rem, 4vw, 3.5rem);
+  /* font-size: clamp(2rem, 4vw, 3.5rem); */
   font-weight: 200;
   background: linear-gradient(
     to right,
@@ -256,11 +268,12 @@ li{
 
 .detail-text3 {
   display: block;
-  font-size: clamp(1rem, 1.7vw, 1.4rem);
+  /* font-size: clamp(1rem, 1.7vw, 1.4rem); */
   padding: 5px 0;
   color: rgb(201, 198, 198);
   width: 100%;
-  max-width: 400px;
+  max-width: 500px;
+  /* background-color: aquamarine; */
   line-height: 1.6;
 }
 
@@ -268,11 +281,15 @@ li{
   background-color: rgb(50, 109, 226);
   color: antiquewhite;
   padding: 15px 25px;
-  border-radius: 5px;
+  border-radius: 10px;
   border: 2px solid transparent;
   cursor: pointer;
-  margin-top: 1.5rem;
+  /* margin-top: 1.5rem; */
   transition: 0.3s ease;
+  width: fit-content;
+  font-size: 18px;
+
+
 }
 
 .hire-btn:hover {
@@ -283,6 +300,12 @@ li{
 
 li {
   list-style: none;
+}
+.media {
+  /* background-color: red; */
+  width: fit-content;
+  display: flex;
+  gap: 15px;
 }
 
 
@@ -303,6 +326,14 @@ li {
     box-sizing: border-box;
   }
 
+  .details{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* background: navajowhite; */
+  }
     .lefthome,
 .righthome {
   height: auto;
@@ -333,10 +364,12 @@ li {
     aspect-ratio: 1;
     object-fit: cover;
   }
-
+  
   .detail-text3 {
     width: 100%;
-    max-width: 400px;
+    max-width: 500px;
+    text-align: center;
+   
   }
 }
 

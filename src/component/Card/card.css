@@ -1,18 +1,23 @@
 .card-div{
-  width: clamp(260px 30vw,400px);
-  min-height: 500px;
-  height: auto;
- box-sizing: border-box;
+  max-width: 500px;
+  max-height: 600px;
+  width: 100%;
+  height: 100%;
+  min-width: 500px;
+  min-height: 600px;
+  flex-wrap: wrap;
 
-  background-color: rgb(59, 59, 59);
-   position: relative;
+  /* background-color: rgb(209, 64, 64); */
+   /* position: relative; */
    display: flex;
    justify-content: center;
-   padding:15px;
+   /* flex-direction: column; */
+   padding: 2px;
    align-items: center;
+   text-align: center;
   border: 2px solid rgb(22, 21, 21) ; 
-   border-radius: 30px;
-   flex-shrink: 0;
+   border-radius: 50px;
+   /* flex-shrink: 0; */
    /* overflow-wrap: break-word; */
 
 }
@@ -34,26 +39,26 @@
 }
 .Project-img{
   /* background-color: aqua; */
-  width:90%;
+  /* width:80%; */
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 2px;
   border-radius: 10px;
   padding: 5px;
   justify-content: center;
   align-items: center;
+  /* overflow: hidden; */
 }
 .img-div{
-  width: 100%;
+  width: 90%;
+  height: 65%;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 5px;
   border-radius: 30px;
-  box-sizing: border-box;
   overflow: hidden;
-  aspect-ratio: 16/9;
   /* border: 2px solid hotpink; */
 }
 .img-div img{
@@ -61,39 +66,103 @@
   height: 100%;
   object-fit: cover;
 }
-.card-div h1{
-  font-size: clamp(1.4rem,2vw,2rem);
-  text-align: center;
-}
+/* .card-div h1{
+  font-size: 2rem;
+} */
 .Projectdescription{
-  width: 90%;
+  width: 100%;
+   max-width: 80%;
   overflow-wrap: anywhere;
-  line-height: 1.5;
-  text-align: center;
+  font-size: 25px;
+  overflow: hidden;
 }
 
 
 @media (max-width:850px){
+.card-div{
+  max-width: 400px;
+  max-height: 700px;
+  width: 100%;
+  height: 100%;
+  min-width: 400px;
+  min-height: 700px;
+  /* flex-wrap: wrap; */
 
-  .card-div{
-  width: 300px;
- min-height: 480px;
-}
-}
-@media (max-width:450px){
+  /* background-color: rgb(233, 184, 184); */
+   /* display: flex;   
+   flex-direction: column;
+   justify-content: center;
+   padding: 2px; */
+   /* align-items: center;
+   text-align: center; */
+  border: 2px solid rgb(22, 21, 21) ; 
+   border-radius: 50px;}
 
-  .card-div{
-  width: min(85vw,320px);
-  min-height: 450px;
-  padding: 12px;
-  border-radius: 25px;
+  /* .card-div{
+
+     max-width: 400px;
+  max-height: 700px;
+  width: 100%;
+  height: 100%;
+  min-width: 400px;
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  /* justify-content:space-evenly; */
+  /* align-items: center; */
+  /* width: 70%;
+  height: 100%; */
+  /* flex-wrap: wrap;
+  background-color: rgb(52, 204, 78);
+} */ 
+
+.Projectdescription{
+  /* width: 100%;
+   max-width: 80%; */
+  overflow-wrap: anywhere;
+  font-size: 25px;
+  overflow: hidden;
 }
 .Project-img{
+  /* background-color: red; */
+   /* width:50%; */
+   /* flex-wrap: wrap; */
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 10px;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+
+}
+}
+@media (max-width:490px){
+
+  .card-div{
+  
+     max-width: 250px;
+  max-height: 800px;
   width: 100%;
+  height: 100%;
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex-direction: column; */
+  flex-wrap: wrap;
+  min-height: 800px;
+  /* background-color: rgb(158, 9, 133); */
+  overflow: hidden;
 }
 .Projectdescription{
-  width: 95%;
-  font-size: 0.9rem;
+  /* width: 100%;
+   max-width: 80%; */
+   /* background-color: olive; */
+  overflow-wrap: anywhere;
+  font-size: 25px;
+  overflow: hidden;
 }
 
 }

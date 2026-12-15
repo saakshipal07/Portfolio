@@ -46,10 +46,10 @@ const Home = () => {
   return (
     <div id='home' >
       <div className="lefthome ">
-        <div className="details">
-          <div className="detail-text1">Hello! <span>I'm</span></div>
-          <div className="detail-text2 ">Sakshi Pal  </div>
-          <div className="detail-text3">
+        <div className="details ">
+          <div className="detail-text1 text-5xl ">Hello! <span  className='text-2xl'>I'm</span></div>
+          <div className="detail-text2 text-6xl ">Sakshi Pal  </div>
+          <div className="detail-text3 text-5xl ">
             <Typewriter
               options={{
                 strings: ["Web developer", "React developer", "Frontend developer"],
@@ -66,13 +66,13 @@ const Home = () => {
             </button>
              <div className='mt-5 flex gap-2 media text-center   '>
               <a href="https://github.com/saakshipal07">
-                    <FontAwesomeIcon icon={faGithub} className='text-2xl'/>
+                    <FontAwesomeIcon icon={faGithub} className='text-4xl'/>
               </a>
               <a href="https://www.linkedin.com/in/sakshi-pal-705312251">
-                 <FontAwesomeIcon icon={faLinkedin} className='text-2xl'/>
+                 <FontAwesomeIcon icon={faLinkedin} className='text-4xl'/>
               </a>
               <a href="https://www.instagram.com/sakshipal_28?fqnt=NzB4Y2c2OG9oeTRl">
-                <FontAwesomeIcon icon={faInstagram} className='text-2xl' />
+                <FontAwesomeIcon icon={faInstagram} className='text-4xl' />
               </a>
                
             </div>
@@ -80,12 +80,9 @@ const Home = () => {
       </div>
 
       <div className="righthome ">
-          
 
               <img src={profileimg} alt="Profile"/>
 
-              
-        
       </div>
       
     </div>
