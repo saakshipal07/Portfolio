@@ -97,7 +97,8 @@ form input  {
 #submit{
   width: 85%;
   min-height: 50px;
-  background-color: rgb(75, 152, 240);
+  background: linear-gradient(to right, rgb(67, 63, 88),rgb(43, 49, 100));
+  /* background-color: rgb(35, 66, 104); */
   font-size: 30px;
   text-align: center;
   display: flex;
@@ -106,7 +107,9 @@ form input  {
   padding: 0;
 }
 #submit:hover{
-  background-color: rgb(36, 75, 134);
+  background-color: rgb(16, 22, 32);
+   background: linear-gradient(to left, rgb(44, 41, 56),rgb(43, 49, 100));
+  cursor: pointer;
 }
 
 @media (max-width:950px) {

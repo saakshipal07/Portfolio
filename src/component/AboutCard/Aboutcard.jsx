@@ -17,8 +17,8 @@ function Aboutcard(props) {
         <div className='flex item-center w-100%  flex-col w-100% '>
 
           <ul className='text-3xl p-4 text-grey-300 mb-1 flex flex-col text-center justify-center items-center'>
-           { Object.values(first).map((ele)=>(
-             <li className='text-[25px] text-grey-300 mb-1'>• {ele}</li>
+           { Object.values(first).map((ele,idx)=>(
+             <li className='text-[25px] text-grey-300 mb-1' key={idx}>• {ele}</li>
            ))
           }
         </ul>

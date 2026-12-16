@@ -67,7 +67,7 @@ const carddata=[
 }
 ,
 {
-    link:"https://budget-trace.netlify.app/",
+    link:"https://portfolio-v2-sakshi.netlify.app/",
     title:" Personal Portfolio",
     projectImg:imgs2,
     projectDescription:" A modern personal portfolio that represents my journey as a frontend developer, highlighting my technical skills, creative ideas, and development projects through an engaging and interactive user experience"
@@ -76,15 +76,15 @@ const carddata=[
 ]
   return (
     <div id='project' >
-      <div className='project-heading'>Project</div>
+      <div className='project-heading'>Projects</div>
       
       <div className='slider'>
         {
           carddata.map((ele,idx)=>(
            
-            <a href={ele.link}  >
+            <a href={ele.link} key={idx} >
         <div className='hover:text-green-100 '>
-           <Card props={carddata[idx]} key={idx}  />
+           <Card props={carddata[idx]} />
           </div>
           </a>
 
