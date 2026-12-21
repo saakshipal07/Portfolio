@@ -26,3 +26,13 @@ body{
   overflow-x: clip;
 
 }
+html{
+  scrollbar-width: thin;
+  scrollbar-color: #38bdf8 #0b1120 ;
+}
+::-webkit-scrollbar{
+  width: 5px;
+}
+/* ::-webkit-scrollbar-track{
+  background: ;
+} */
