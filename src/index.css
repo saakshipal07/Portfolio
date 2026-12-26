@@ -27,11 +27,11 @@ body{
 
 }
 html{
-  scrollbar-width: thin;
+  scrollbar-width: none;
   scrollbar-color: #38bdf8 #0b1120 ;
 }
 ::-webkit-scrollbar{
-  width: 5px;
+  width: 0;
 }
 /* ::-webkit-scrollbar-track{
   background: ;

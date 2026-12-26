@@ -31,10 +31,10 @@
    justify-content: center;
   overflow-x: hidden;
   flex-wrap: wrap;
-  /* scroll-behavior: smooth; */
+  scroll-behavior: smooth;
  
   /* overflow-y: hidden; */
-  /* scrollbar-width: none;  */
+  scrollbar-width: none; 
 }
 
 
@@ -45,9 +45,9 @@
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    /* overflow-x: hidden;
-    overflow-y: scroll;
-    scrollbar-width: none; */
+     /* overflow-x: hidden; */
+    /* overflow-y: scroll; */
+    scrollbar-width: none; 
     justify-content: center;
     align-items: center;
 
